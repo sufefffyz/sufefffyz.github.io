@@ -6,9 +6,9 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Yuzhang Fei, third-year Ph.D. student at Renmin University of China. Research interests: dynamic graphs, spatiotemporal forecasting and graph foundation models.">
+    <meta name="description" content="Yuzhang Fei, Ph.D. student at Renmin University of China. Research interests: dynamic graph learning, generative recommendation and recommendation agents.">
     
-    <meta name="keywords" content="Yuzhang Fei, dynamic graphs, spatiotemporal forecasting, graph foundation models">
+    <meta name="keywords" content="Yuzhang Fei, dynamic graph learning, generative recommendation, recommendation agents">
     
     
     <link rel="canonical" href="https://sufefffyz.github.io/"/>
@@ -25,6 +25,21 @@
     <link rel="stylesheet" href="./assets/css/publications.css">
     
 
+    <style>
+      .cv-entry { margin-bottom: 22px; }
+      .entry-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin-bottom: 4px; }
+      .entry-heading h3 { font-size: 17px; line-height: 1.4; margin: 0; }
+      .entry-date { font-size: 14px; white-space: nowrap; }
+      .entry-detail { margin-bottom: 6px; }
+      .cv-entry ul { margin-top: 8px; margin-bottom: 0; padding-left: 22px; }
+      .cv-entry li { margin-bottom: 5px; }
+      .publication { padding-left: 22px; }
+      .publication li { padding-left: 2px; }
+      .publication-title { font-weight: 600; }
+      .venue { font-weight: 600; color: #043361; }
+      section h2:not(:first-child) { margin-top: 30px; }
+      @media (prefers-color-scheme: dark) { .venue { color: #3eb7f0; } }
+    </style>
   </head>
   <body>
     <div class="wrapper">
@@ -37,7 +52,7 @@
         <h1>Yuzhang Fei</h1>
 
         
-        <position style="font-size:1.10rem;">Third-year Ph.D. Student</position>
+        <position style="font-size:1.10rem;">Ph.D. Student</position>
         <br>
         
         
@@ -64,17 +79,82 @@
       <section>
 
       <h2 id="about-me">About Me</h2>
-      <p>I am a third-year Ph.D. student at <a href="https://www.ruc.edu.cn/">Renmin University of China</a>, advised by Zhewei Wei. My research focuses on dynamic graphs, spatiotemporal forecasting and graph foundation models.</p>
+      <p>I am a Ph.D. student at the Gaoling School of Artificial Intelligence, <a href="https://www.ruc.edu.cn/">Renmin University of China</a>, advised by <a href="https://weizhewei.com/">Prof. Zhewei Wei</a>.</p>
 
       <h2 id="research-interests">Research Interests</h2>
       <ul>
-        <li>Dynamic graphs</li>
-        <li>Spatiotemporal forecasting</li>
-        <li>Graph foundation models</li>
+        <li>Dynamic Graph Learning</li>
+        <li>Generative Recommendation</li>
+        <li>Recommendation Agents</li>
       </ul>
 
-      <h2 id="contact">Contact</h2>
-      <p>Email: <a href="mailto:yuzhang.fei@ruc.edu.cn">yuzhang.fei@ruc.edu.cn</a></p>
+      <h2 id="publications">Publications</h2>
+      <ol class="publication">
+        <li>
+          <a class="publication-title" href="https://arxiv.org/abs/2610.38385">Revisiting Temporal Link Prediction through Structural Proximity</a><br>
+          <strong>Yuzhang Fei</strong>, Yanping Zheng, Lu Yi, Zhewei Wei<br>
+          <span class="venue">ICLR 2027 (Accepted)</span> &nbsp; <a href="https://arxiv.org/abs/2610.38385">[arXiv]</a>
+        </li>
+      </ol>
+
+      <h2 id="education">Education</h2>
+      <div class="cv-entry">
+        <div class="entry-heading">
+          <h3>Renmin University of China</h3>
+          <span class="entry-date">Sep. 2024 &ndash; Present</span>
+        </div>
+        <p class="entry-detail">Ph.D. student in Artificial Intelligence<br>
+          Gaoling School of Artificial Intelligence<br>
+          Advisor: Prof. Zhewei Wei &middot; Expected graduation: June 2029</p>
+      </div>
+      <div class="cv-entry">
+        <div class="entry-heading">
+          <h3>Shanghai University of Finance and Economics</h3>
+          <span class="entry-date">Sep. 2020 &ndash; June 2024</span>
+        </div>
+        <p class="entry-detail">Undergraduate degree in Computer Science and Technology<br>
+          School of Information Management and Engineering<br>
+          GPA: 3.84/4.00 &middot; Rank: 2/47</p>
+      </div>
+
+      <h2 id="research-experience">Research Experience</h2>
+      <div class="cv-entry">
+        <div class="entry-heading">
+          <h3>Alimama &middot; Research Intern</h3>
+          <span class="entry-date">Mar. 2025 &ndash; Dec. 2025</span>
+        </div>
+        <p class="entry-detail"><strong>Revenue Maximization through Price and Commission Allocation</strong></p>
+        <ul>
+          <li>Studied how price and commission changes affect information diffusion and multi-product sales in Taoke networks, exploring spatiotemporal sales modeling and dynamic allocation under budget constraints.</li>
+          <li>Developed and evaluated sales forecasting models on real Taoke business data, incorporating price and commission features into a TimeXer baseline with RevIN to address sparse, noisy and non-stationary sales.</li>
+          <li>Analyzed competition, cooperation and rotation effects among products, exploring dynamic dependencies in non-stationary multivariate time series.</li>
+        </ul>
+      </div>
+
+      <h2 id="projects">Open Source &amp; Projects</h2>
+      <div class="cv-entry">
+        <div class="entry-heading">
+          <h3><a href="https://github.com/AlgRUC/JittorGeometric">JittorGeometric</a></h3>
+          <span class="entry-date">Open Source</span>
+        </div>
+        <p class="entry-detail">One of the main contributors to an open-source graph machine learning library built on the Jittor deep learning framework.</p>
+      </div>
+      <div class="cv-entry">
+        <div class="entry-heading">
+          <h3>Interpretable Fund Ranking Prediction via Style Recognition</h3>
+        </div>
+        <p class="entry-detail">Undergraduate Innovation and Entrepreneurship Training Project &middot; Core team member</p>
+        <p class="entry-detail">Analyzed historical fund data and selected predictive factors using Python and pandas; built graph neural network models to predict fund trends and investment styles.</p>
+      </div>
+
+      <h2 id="honors">Selected Honors &amp; Awards</h2>
+      <ul>
+        <li>Graduate Academic Scholarship, Third Prize, Renmin University of China &mdash; 2025, 2026</li>
+        <li>National Scholarship &mdash; 2021, 2022</li>
+        <li>Second Prize, National Final, 13th Chinese Mathematics Competitions (Non-Mathematics Category)</li>
+        <li>Bronze Medal, ACM-ICPC Hangzhou Regional Contest</li>
+        <li>Bronze Medal, CCPC Guangzhou Regional Contest</li>
+      </ul>
 
       <br>
       <p><small>Powered by <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</small></p>
